@@ -29,3 +29,4 @@
 ## December 4
 * Complete Production README.md
 * Refine website and finish styling website
+* Finish testing and debugging
