@@ -6,4 +6,4 @@
 * Party info with live chat
 * Virtual party feature
 # Bonus Features
-*
+* Mobile compatibility 
