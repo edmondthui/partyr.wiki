@@ -1,9 +1,9 @@
 # Functionality & MVP
 - [ ] User Auth
-- [ ] Profiles 
+- [ ] Hosting parties (CRUD functionalities)
 - [ ] Finding and joining parties
-- [ ] Hosting parties
 - [ ] Party info with live chat
-- [ ] Virtual party feature
+- [ ] User dashboard
 # Bonus Features
 - [ ] Mobile compatibility 
+- [ ] Virtual party feature
