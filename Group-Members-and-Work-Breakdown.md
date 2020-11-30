@@ -4,27 +4,29 @@
 * Alexandria Wong - Frontend Lead
 * Ray Liang - Flex Developer
 
-## November 30
-* Build React skeleton
-* Setup backend
-* Finish user auth
-* Connect React App to database
-* Site hosted on Heroku
+## November 30 
+* Build React skeleton - All
+* Setup backend directory & file structure - Jasmine, Edmond 
+* Finish user authentication (ex. demo login) - All
+* Connect React App to database - Edmond
+* Host site on Heroku - Ray
 
-## December 1
-* Implement frontend/backend routes for parties
-* Get started with Websockets and Google API
+## December 1 
+* Implement frontend routes - Alexandria
+* Implement backend routes (ex. parties) - Jasmine 
+* Get started with Websockets and Google Maps API
 * Start working on functionality
 
 ## December 2
+* Websockets for live chat feature 
 * Continue working on functionality on routes and build API requests to backend
-* Start designing website and CSS
-* Implement Google API and Websockets for live chat
+* Start designing webpage and CSS
+* Implement Google Maps API 
 
 ## December 3
 * Debugging and making sure all features work
 * Seed database with test data to test all features
-* Find and fix any bugs
+* Find and fix any bugs, data cleanup
 
 ## December 4
 * Complete Production README.md
